@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#fbf7ee" />
+    <title>成长金管家｜AI亲子教育资金规划工具</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell" aria-live="polite">
+      <section class="phone-frame">
+        <div class="mini-status" aria-hidden="true">
+          <span>9:41</span>
+          <span class="mini-capsule"></span>
+          <span>5G</span>
+        </div>
+
+        <div class="topbar">
+          <button class="icon-button hidden" id="backBtn" type="button" aria-label="返回上一页">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M15 18l-6-6 6-6" />
+            </svg>
+          </button>
+          <div>
+            <p class="brand">成长金管家</p>
+            <h1 id="pageTitle">AI亲子教育资金规划工具</h1>
+          </div>
+          <button class="text-link hidden" id="resetBtn" type="button">重置</button>
+        </div>
+
+        <div class="progress-wrap hidden" id="progressWrap">
+          <div class="progress-label">
+            <span id="progressText">流程进度</span>
+            <span id="progressPercent">0%</span>
+          </div>
+          <div class="progress-track">
+            <span id="progressBar"></span>
+          </div>
+        </div>
+
+        <section id="screen" class="screen"></section>
+      </section>
+    </main>
+
+    <template id="loginScreen">
+      <div class="login-hero">
+        <div class="product-mark" aria-hidden="true">
+          <svg viewBox="0 0 120 120">
+            <rect x="16" y="28" width="88" height="70" rx="10" fill="#f3f7fc" stroke="#d7e3f2" />
+            <path d="M30 76c16-18 31-16 45 0 7-10 15-14 25-13" fill="none" stroke="#0e5aa7" stroke-width="5" stroke-linecap="round" />
+            <circle cx="43" cy="48" r="10" fill="#f7c66b" />
+            <circle cx="75" cy="46" r="12" fill="#9bd7b2" />
+            <path d="M30 92h60" stroke="#0e5aa7" stroke-width="5" stroke-linecap="round" />
+          </svg>
+        </div>
+        <p class="eyebrow">微信小程序体验版</p>
+        <h2>成长金管家</h2>
+        <p class="subtitle">AI亲子教育资金规划工具</p>
+        <p class="intro">从孩子成长阶段出发，规划教育金、识别焦虑消费、轻量承接保障服务。</p>
+      </div>
+      <div class="login-card">
+        <p class="login-note">比赛演示版本，登录仅用于模拟小程序体验，不会上传家庭数据。</p>
+        <button class="primary-button" data-action="login" type="button">
+          <span class="button-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5c0-3.6 3.5-6.5 7.7-6.5S20 8.9 20 12.5 16.5 19 12.3 19c-.8 0-1.6-.1-2.3-.3L6 20l1.2-3c-1.4-1.2-2.2-2.7-2.2-4.5z" /></svg>
+          </span>
+          微信一键登录
+        </button>
+      </div>
+    </template>
+  </body>
+  <script src="./app.js"></script>
+</html>
